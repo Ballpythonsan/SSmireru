@@ -1,0 +1,8 @@
+{
+	"pack": {
+		"max_format": 75.0,
+		"min_format": 55.0,
+		"pack_format": 55,
+		"description": "前提modとしてVariantsCITを要求します 1.21.5~向け制作者@Ballpythonsan"
+	}
+}
